@@ -1,0 +1,13 @@
+campaign_id,campaign_name,channel,utm_campaign,start_date,end_date,budget
+1,Search Campaign 1,Search,search_202601_01,2026-01-07,2026-03-19,20000.0
+2,Search Campaign 2,Search,search_202601_02,2026-01-15,2026-03-18,20000.0
+3,Search Campaign 3,Search,search_202601_03,2026-01-21,2026-03-20,5000.0
+4,Search Campaign 4,Search,search_202601_04,2026-01-19,2026-03-02,8000.0
+5,Social Campaign 1,Social,social_202601_01,2026-01-11,2026-02-23,20000.0
+6,Social Campaign 2,Social,social_202601_02,2026-01-04,2026-02-16,8000.0
+7,Social Campaign 3,Social,social_202601_03,2026-01-22,2026-02-12,12000.0
+8,Social Campaign 4,Social,social_202601_04,2026-01-30,2026-03-28,5000.0
+9,Display Campaign 1,Display,display_202601_01,2026-01-28,2026-03-09,2000.0
+10,Display Campaign 2,Display,display_202601_02,2026-01-12,2026-03-30,20000.0
+11,Display Campaign 3,Display,display_202601_03,2026-01-12,2026-02-25,2000.0
+12,Display Campaign 4,Display,display_202601_04,2026-01-27,2026-03-29,12000.0
